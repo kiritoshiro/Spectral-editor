@@ -7,7 +7,7 @@ edition = "2021"
 macroquad = "0.4"
 hound = "3.5"
 rustfft = "6"
-rfd = "0.17"
+rfd = "0.18"
 cpal = "0.18"
 symphonia = { version = "0.5", features = ["mp3", "aac", "isomp4", "flac", "wav", "pcm", "ogg", "vorbis", "adpcm", "alac"] }
 
